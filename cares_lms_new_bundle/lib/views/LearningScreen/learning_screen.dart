@@ -1,0 +1,30 @@
+import 'package:flutter/material.dart';
+import 'package:get/get.dart';
+import 'package:cares_lms_new/global_widgets/in_app_bar.dart';
+import 'package:cares_lms_new/views/LearningScreen/widgets/header_section.dart';
+import 'package:cares_lms_new/views/LearningScreen/widgets/instructor_section.dart';
+import 'package:cares_lms_new/views/LearningScreen/widgets/modules_section.dart';
+
+class LearningScreen extends StatelessWidget {
+  const LearningScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final arg = Get.arguments;
+    return Scaffold(
+      appBar: inAppBar('Course Details'),
+      body: Padding(
+        padding: const EdgeInsets.all(15),
+        child: SingleChildScrollView(
+          child: Column(
+            children: [
+              HeaderSection(arg: arg),
+              const InstructorSection(),
+              ModulesSection(course: arg)
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}

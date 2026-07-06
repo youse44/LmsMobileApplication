@@ -1,0 +1,64 @@
+name: cares_lms_new
+description: A new Flutter project.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.6 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.2
+  http: ^1.1.0
+  get: ^4.6.5
+  get_storage: ^2.1.1
+  flutter_svg: ^2.0.9
+  lottie: ^3.3.2
+  shared_preferences: ^2.2.2
+  google_fonts: ^8.0.2
+  carousel_slider: ^5.0.0
+  page_view_dot_indicator: ^2.3.0
+  flutter_staggered_grid_view: ^0.7.0
+
+  file_picker: ^8.0.0
+  permission_handler: ^11.3.1
+  path_provider: ^2.1.2
+  image_picker: ^1.0.7
+  uuid: ^4.5.1
+  path: ^1.9.0
+  intl: ^0.19.0
+
+  # مكتبة فتح الروابط والـ PDF
+  url_launcher: ^6.2.5
+  open_file: ^3.5.0
+  flutter_pdfview: ^1.3.2
+
+  # مكتبات الفيديو
+  video_player: ^2.7.2
+  chewie: ^1.7.1
+  youtube_player_flutter: ^9.1.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/svg/
+    - assets/json/
+    - assets/videos/
+    - assets/mock/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  web:
+    generate: true
+  image_path: assets/images/app_logo.png
